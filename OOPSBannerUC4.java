@@ -1,0 +1,23 @@
+package com.bridgelabz.banner;
+
+public class OOPSBannerUC4 {
+
+    public static void main(String[] args) {
+        printOOPSBanner();
+    }
+
+    private static void printOOPSBanner() {
+
+        String[] bannerLines = {
+                String.join(" ", "*****", "*****", "*****", "*****"),
+                String.join(" ", "*   *", "*   *", "*   *", "*"),
+                String.join(" ", "*   *", "*****", "*****", "*****"),
+                String.join(" ", "*   *", "*",     "*",     "*"),
+                String.join(" ", "*****", "*",     "*",     "*****")
+        };
+
+        for (String line : bannerLines) {
+            System.out.println(line);
+        }
+    }
+}
